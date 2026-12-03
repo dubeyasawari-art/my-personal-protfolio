@@ -1,2 +1,2 @@
-# my-personal-protfolio
+# my-personal-portfolio
 My first personal portfolio website
